@@ -6,6 +6,6 @@
   "version": "1.0.0",
   "websiteUrl": "https://deviantly.ai",
   "remotes": [
-    { "type": "streamable-http", "url": "https://mcp.deviantly.ai/mcp?mode=tools" }
+    { "type": "streamable-http", "url": "https://mcp.deviantly.ai/connect" }
   ]
 }
