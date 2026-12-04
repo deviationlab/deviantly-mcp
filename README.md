@@ -13,7 +13,7 @@ This is a hosted server: nothing to run, no API key to copy. This repository hol
 Server URL:
 
 ```text
-https://mcp.deviantly.ai/mcp?mode=tools
+https://mcp.deviantly.ai/connect
 ```
 
 You need a [Deviantly account](https://app.deviantly.ai). Sign in through your browser when your client asks.
@@ -23,7 +23,7 @@ You need a [Deviantly account](https://app.deviantly.ai). Sign in through your b
 ```json
 {
   "servers": {
-    "deviantly": { "type": "http", "url": "https://mcp.deviantly.ai/mcp?mode=tools" }
+    "deviantly": { "type": "http", "url": "https://mcp.deviantly.ai/connect" }
   }
 }
 ```
@@ -31,7 +31,7 @@ You need a [Deviantly account](https://app.deviantly.ai). Sign in through your b
 ### Claude Code
 
 ```bash
-claude mcp add --transport http deviantly "https://mcp.deviantly.ai/mcp?mode=tools"
+claude mcp add --transport http deviantly https://mcp.deviantly.ai/connect
 ```
 
 ### Cursor (`.cursor/mcp.json`)
@@ -39,7 +39,7 @@ claude mcp add --transport http deviantly "https://mcp.deviantly.ai/mcp?mode=too
 ```json
 {
   "mcpServers": {
-    "deviantly": { "url": "https://mcp.deviantly.ai/mcp?mode=tools" }
+    "deviantly": { "url": "https://mcp.deviantly.ai/connect" }
   }
 }
 ```
