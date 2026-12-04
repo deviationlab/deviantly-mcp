@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.deviationlab/deviantly",
+  "title": "Deviantly",
+  "description": "Find rising TikTok Shop, dropshipping and print-on-demand products with trend data.",
+  "version": "1.0.0",
+  "websiteUrl": "https://deviantly.ai",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.deviantly.ai/mcp?mode=tools" }
+  ]
+}
