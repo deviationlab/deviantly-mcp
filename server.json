@@ -3,8 +3,12 @@
   "name": "io.github.deviationlab/deviantly",
   "title": "Deviantly",
   "description": "Find rising TikTok Shop, dropshipping and print-on-demand products with trend data.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://deviantly.ai",
+  "repository": {
+    "url": "https://github.com/deviationlab/deviantly-mcp",
+    "source": "github"
+  },
   "remotes": [
     { "type": "streamable-http", "url": "https://mcp.deviantly.ai/connect" }
   ]
