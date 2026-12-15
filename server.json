@@ -7,8 +7,16 @@
   "websiteUrl": "https://deviantly.ai",
   "repository": {
     "url": "https://github.com/deviationlab/deviantly-mcp",
-    "source": "github"
+    "source": "github",
+    "id": "1482972070"
   },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/deviationlab/deviantly-mcp/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "remotes": [
     { "type": "streamable-http", "url": "https://mcp.deviantly.ai/connect" }
   ]
