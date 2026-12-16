@@ -3,6 +3,7 @@
 <img src="https://raw.githubusercontent.com/deviationlab/deviantly-mcp/main/assets/logo.png" width="96" alt="Deviantly logo">
 
 [![MCP Badge](https://lobehub.com/badge/mcp/deviationlab-deviantly-mcp)](https://lobehub.com/mcp/deviationlab-deviantly-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-deviationlab-deviantly-mcp-febb0936/badge.svg)](https://www.tensorblock.co/mcp/servers/github-deviationlab-deviantly-mcp-febb0936)
 
 **Find products people want before the market gets crowded.**
 
