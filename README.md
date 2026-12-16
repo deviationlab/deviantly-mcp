@@ -1,5 +1,7 @@
 # Deviantly MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-deviationlab-deviantly-mcp-febb0936/badge.svg)](https://www.tensorblock.co/mcp/servers/github-deviationlab-deviantly-mcp-febb0936)
+
 <img src="assets/logo.png" width="96" alt="Deviantly logo">
 
 **Find products people want before the market gets crowded.**
